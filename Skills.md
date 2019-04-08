@@ -33,5 +33,3 @@
 \* Doesn't work / works for original character only
 
 \*\* Works, but you get stuck in place
-
-\*\*\* Doesn't crash, but doesn't do anything besides displacement
