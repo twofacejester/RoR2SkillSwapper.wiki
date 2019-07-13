@@ -31,6 +31,11 @@
 * StunDrone \*\*
 * ToolbotDash
 * Swap \*
+### Rex
+* FireSyringe
+* AimMortar2
+* SonicBoom
+* FireFlower2
 ### Bandit
 * FireShotgun
 * LightsOut
