@@ -1,4 +1,4 @@
-# Survivors
+# Supported Survivors
 
 * Commando
 * Engineer
@@ -6,3 +6,4 @@
 * Mage
 * Merc
 * Toolbot
+* Treebot
